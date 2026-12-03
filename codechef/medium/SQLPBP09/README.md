@@ -31,7 +31,7 @@ employee_id	employee_name	company	category	department	salary
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T18:17:18.236Z  
+**Submitted:** 2026-12-03T09:34:20.474Z  
 
 ```sql
 -- your code goes here
