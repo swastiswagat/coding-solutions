@@ -63,16 +63,15 @@ Explanation:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 373 ms (beats 50.85%)  
-**Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-04T18:03:49.700Z  
+**Runtime:** 75 ms  
+**Memory:** 0B  
+**Submitted:** 2026-12-04T18:04:40.835Z  
 
 ```sql
 # Write your MySQL query statement below
-SELECT class
-FROM Courses
-GROUP BY class
-HAVING COUNT(student) >= 5;
+Select class from Courses 
+group by class
+having count(student) >= 5;
 ```
 
 ---
