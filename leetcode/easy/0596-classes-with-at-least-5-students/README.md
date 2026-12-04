@@ -63,9 +63,9 @@ Explanation:
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 75 ms  
-**Memory:** 0B  
-**Submitted:** 2026-12-04T18:04:40.835Z  
+**Runtime:** 307 ms (beats 82.72%)  
+**Memory:** 0B (beats 100.00%)  
+**Submitted:** 2026-12-04T18:04:46.346Z  
 
 ```sql
 # Write your MySQL query statement below
