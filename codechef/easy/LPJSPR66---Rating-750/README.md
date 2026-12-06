@@ -13,7 +13,7 @@ Rectify the given code to print the smallest among them.
 **Language:** JavaScript  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T19:43:32.364Z  
+**Submitted:** 2026-12-06T06:01:10.276Z  
 
 ```js
 let x = 2;
