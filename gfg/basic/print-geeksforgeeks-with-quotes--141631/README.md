@@ -18,7 +18,7 @@ Output: "GeeksForGeeks"
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T16:40:30.639Z  
+**Submitted:** 2026-12-07T16:41:14.420Z  
 
 ```py
 # code here
