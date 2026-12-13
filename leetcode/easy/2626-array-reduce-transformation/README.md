@@ -73,9 +73,9 @@ Explanation: For empty arrays, the answer is always init.
 ## Solution
 
 **Language:** JavaScript  
-**Runtime:** 42 ms  
-**Memory:** 55.3 MB  
-**Submitted:** 2026-12-13T17:59:25.874Z  
+**Runtime:** 46 ms (beats 78.47%)  
+**Memory:** 60.3 MB (beats 30.00%)  
+**Submitted:** 2026-12-13T17:59:30.492Z  
 
 ```js
 /**
