@@ -10,14 +10,12 @@ class Solution {
 
         while (left <= right) {
             int mid = left + (right - left) / 2;
-            
-            // Use long to prevent integer overflow when computing mid * mid
             long square = (long) mid * mid;
 
             if (square == x) {
                 return mid;
             } else if (square < x) {
-                ans = mid;      // Store the floor value and look for a larger one
+                ans = mid;
                 left = mid + 1;
             } else {
                 right = mid - 1;
