@@ -47,8 +47,8 @@ Output: [3,4,6,16,17]
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 44.1 MB (beats 7.00%)  
-**Submitted:** 2026-12-31T15:16:17.076Z  
+**Memory:** 44.3 MB (beats 7.00%)  
+**Submitted:** 2026-12-31T15:22:06.284Z  
 
 ```java
 class Solution {
